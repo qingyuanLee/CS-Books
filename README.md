@@ -47,6 +47,46 @@
 * [Effective Java（第2版）](Effective%20Java（第2版）/)
 * [Java编程思想第4版.pdf](Java编程思想第4版.pdf)
 
+## Python
+
+### 入门与基础
+
+* [Python编程：从入门到实践.pdf](Python/入门与基础/Python编程：从入门到实践.pdf)
+* [《疯狂Python讲义》.pdf](Python/入门与基础/《疯狂Python讲义》.pdf)
+* [Python核心编程（第二版）.pdf](Python/入门与基础/Python核心编程（第二版）.pdf)
+* [Python3-廖雪峰.pdf](Python/入门与基础/Python3-廖雪峰.pdf)
+* [廖雪峰Python3教程.pdf](Python/入门与基础/廖雪峰Python3教程.pdf)
+* [跟老齐学python3.pdf](Python/入门与基础/跟老齐学python3.pdf)
+
+### 进阶与最佳实践
+
+* [effective-python.pdf](Python/进阶与最佳实践/effective-python.pdf)
+* [《Python Cookbook》第三版中文v2.0.0.pdf](Python/进阶与最佳实践/《Python%20Cookbook》第三版中文v2.0.0.pdf)
+* [《Python Cookbook》第三版中文v1.0.2.pdf](Python/进阶与最佳实践/《Python%20Cookbook》第三版中文v1.0.2.pdf)
+* [python3-presentation.pdf](Python/进阶与最佳实践/python3-presentation.pdf)
+
+### Web 开发
+
+* [Django教程自强学堂.pdf](Python/Web开发/Django教程自强学堂.pdf)
+* [django-new.pdf](Python/Web开发/django-new.pdf)
+
+### 爬虫与数据采集
+
+* [Python3网络爬虫开发实战.pdf](Python/爬虫与数据采集/Python3网络爬虫开发实战.pdf)
+* [scrapy-chinese.pdf](Python/爬虫与数据采集/scrapy-chinese.pdf)
+
+### 机器学习与深度学习
+
+* [Python深度学习.pdf](Python/机器学习与深度学习/Python深度学习.pdf)
+* [Python_Deep_Learning_Cookbook.pdf](Python/机器学习与深度学习/Python_Deep_Learning_Cookbook.pdf)
+* [《机器学习实战：基于Scikit-Learn和TensorFlow》高清中文PDF.pdf](Python/机器学习与深度学习/《机器学习实战：基于Scikit-Learn和TensorFlow》高清中文PDF.pdf)
+* [PYTHON自然语言处理【中文版】.pdf](Python/机器学习与深度学习/PYTHON自然语言处理【中文版】.pdf)
+
+### 数据结构与算法
+
+* [python-data-structure-cn.pdf](Python/数据结构与算法/python-data-structure-cn.pdf)
+* [Python刷题.pdf](Python/数据结构与算法/Python刷题.pdf)
+
 ## HTML/CSS/JS
 
 * [HTML＆XHTML权威指南.pdf](HTML＆XHTML权威指南.pdf)
@@ -87,6 +127,7 @@
 ## Unix/Linux
 
 * [UNIX环境高级编程_第二版中文.pdf](UNIX环境高级编程_第二版中文.pdf)
+* [鸟哥Linux私房菜第四版.pdf](鸟哥Linux私房菜第四版.pdf)
 
 ## Windows
 
@@ -104,6 +145,7 @@
 * [TCP-IP 详解](TCP-IP%20详解/)
 * [UNIX网络编程](UNIX网络编程/)
 * [计算机网络（第7版）-谢希仁.pdf](计算机网络（第7版）-谢希仁.pdf)
+* [leaning-nginx.pdf](leaning-nginx.pdf)
 
 # 编译链接库
 
@@ -113,6 +155,7 @@
 # 设计模式
 
 * [Head First 设计模式.pdf](Head%20First%20设计模式.pdf)
+* [设计模式之禅.pdf](设计模式之禅.pdf)
 * [重构-改善即有代码的设计.pdf](重构-改善即有代码的设计.pdf)
 
 # 计算机科学
@@ -131,6 +174,9 @@
 * [黑客与画家 [中文版].pdf](黑客与画家%20[中文版].pdf)
 * [人月神话.pdf](人月神话.pdf)
 * [入侵的艺术 凯文.米特尼克.pdf](入侵的艺术%20凯文.米特尼克.pdf)
+* [《2017阿里技术年度精选（上）》.pdf](《2017阿里技术年度精选（上）》.pdf)
+* [《2017阿里技术年度精选（下）》.pdf](《2017阿里技术年度精选（下）》.pdf)
+* [git-cheatsheet.pdf](git-cheatsheet.pdf)
 
 ---
 
